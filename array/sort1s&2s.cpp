@@ -4,7 +4,7 @@
 using namespace std;
 class Solution {
 public:
-    void sortColors(vector<int>& nums) {
+    void sortColors(vector<int>& nums) {//T.C O(N), S.C O(1)
         int n = nums.size();
         int low = 0, mid = 0, high = n-1;
         while(mid<=high){
